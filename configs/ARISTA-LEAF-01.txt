@@ -1,0 +1,119 @@
+Current configuration : 1842 bytes
+version 15.0
+service timestamps debug datetime msec
+service timestamps log datetime msec
+hostname ARISTA-LEAF-01
+enable password <removed>
+ip routing
+!
+interface Ethernet1
+ no shutdown
+ ip address 10.20.0.1 255.255.255.0
+!
+interface Ethernet2
+ no shutdown
+ switchport mode access
+!
+interface Ethernet3
+ no shutdown
+ switchport mode access
+!
+interface Ethernet4
+ no shutdown
+ switchport mode access
+!
+interface Ethernet5
+ no shutdown
+ switchport mode access
+!
+interface Ethernet6
+ no shutdown
+ switchport mode access
+!
+interface Ethernet7
+ no shutdown
+ switchport mode access
+!
+interface Ethernet8
+ no shutdown
+ switchport mode access
+!
+interface Ethernet9
+ no shutdown
+ switchport mode access
+!
+interface Ethernet10
+ no shutdown
+ switchport mode access
+!
+interface Ethernet11
+ no shutdown
+ switchport mode access
+!
+interface Ethernet12
+ no shutdown
+ switchport mode access
+!
+interface Ethernet13
+ no shutdown
+ switchport mode access
+!
+interface Ethernet14
+ no shutdown
+ switchport mode access
+!
+interface Ethernet15
+ no shutdown
+ switchport mode access
+!
+interface Ethernet16
+ no shutdown
+ switchport mode access
+!
+interface Ethernet17
+ no shutdown
+ switchport mode access
+!
+interface Ethernet18
+ no shutdown
+ switchport mode access
+!
+interface Ethernet19
+ no shutdown
+ switchport mode access
+!
+interface Ethernet20
+ no shutdown
+ switchport mode access
+!
+interface Ethernet21
+ no shutdown
+ switchport mode access
+!
+interface Ethernet22
+ no shutdown
+ switchport mode access
+!
+interface Ethernet23
+ no shutdown
+ switchport mode access
+!
+interface Ethernet24
+ no shutdown
+ switchport mode access
+!
+interface Ethernet49/1
+ no shutdown
+ switchport mode trunk
+!
+interface Ethernet50/1
+ no shutdown
+ switchport mode trunk
+!
+interface Management1
+ no shutdown
+!
+interface Console
+ no shutdown
+ switchport mode access
+end
